@@ -18,4 +18,4 @@
 ## [TravisCI](https://travis-ci.org/)
 ## [SonarCloud](https://sonarcloud.io/)
 ## [Heroku](https://www.heroku.com/)
-## [Apiary](https://app.apiary.io/dbviewer/editor)
+## [Apiary](https://dbviewer.docs.apiary.io/#)
